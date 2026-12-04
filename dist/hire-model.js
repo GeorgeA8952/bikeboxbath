@@ -3,7 +3,7 @@ import {validateHireDates} from './pricing.js';
 import {TERMS_VERSION} from './enquiry.js';
 
 export function createHireState(){
- return {start:'',end:'',name:'',email:'',bike:'',airline:'',message:'',payment:'PayPal',acceptedTerms:false,step:1,furthest:1,receipt:null};
+ return {start:'',end:'',name:'',email:'',bike:'',airline:'',message:'',payment:'To be decided',acceptedTerms:false,step:1,furthest:1,receipt:null,emailPrepared:false};
 }
 export function collectionRange(start,end,today,max){
  if(!validDate(start)||start<today||start>addDays(max,-4))return {start,end:''};

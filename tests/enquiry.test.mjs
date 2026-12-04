@@ -29,3 +29,11 @@ test('a copied draft does not claim terms acceptance until the checkbox was sele
  assert.doesNotMatch(enquiryText(enquiry,today),/I have read and accepted/);
  assert.match(enquiryText({...enquiry,acceptedTerms:true},today),/I have read and accepted/);
 });
+
+test('malformed optional fields produce validation errors instead of crashing the request',()=>{
+ assert.match(validateDetails(null),/hire details/);
+ assert.match(validateDetails({...enquiry,message:{unexpected:true}}),/Enter text/);
+ assert.match(validateDetails({...enquiry,airline:42}),/Enter text/);
+ assert.equal(validateDetails({...enquiry,email:' rider@example.test '}),'');
+ assert.match(enquiryText({...enquiry,payment:'To be decided'},today),/Payment preference: To be decided/);
+});

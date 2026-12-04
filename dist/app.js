@@ -33,7 +33,7 @@ function render(focus=false){
  cleanup();cleanup=()=>{};
  const requested=location.hash.replace(/^#\/?/,'').split('?')[0]||'home';route=({book:'enquire',contact:'about'}[requested]||requested);
  document.body.dataset.route=route;
- $('#main').innerHTML=pages[route]?pages[route]():pageIntro('Page not found','Page not found.','This page could not be found.')+'<div class="shell section"><a class="button" href="#/">Back to the homepage →</a></div>';
+ $('#main').innerHTML=pages[route]?pages[route]():pageIntro('Page not found','Page not found.','This page could not be found.')+'<div class="shell section"><a class="button" href="#/">Back to the homepage</a></div>';
  document.title=(titles[route]||'Page not found')+' | Bike Box Bath';
  document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===route)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
  $('#main-nav').classList.remove('open');$('#menu-toggle').setAttribute('aria-expanded','false');
@@ -46,3 +46,4 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('#main-nav').clas
 $('#year').textContent=new Date().getFullYear();
 window.addEventListener('hashchange',()=>{if(location.hash==='#main'){$('#main').focus();return;}render(true);});
 render();
+backendInfo().then(info=>{const link=$('#admin-link');if(link)link.hidden=!info.ready;});

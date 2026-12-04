@@ -6,8 +6,10 @@ export const PAYMENTS = ['To be decided','PayPal','BACS bank transfer','Cash on 
 export function escapeHtml(value='') { return String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 export function dateLabel(value) { return value ? new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(value+'T12:00:00Z')) : 'Not chosen'; }
 export function validateDetails(data) {
+  if(!data||typeof data!=='object')return 'Enter your hire details.';
+  for(const key of ['airline','message'])if(data[key]!=null&&typeof data[key]!=='string')return 'Enter text for your flight details and message.';
   if (typeof data.name!=='string'||!data.name.trim()) return 'Enter your name.';
-  if (typeof data.email!=='string'||data.email.length>254||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) return 'Enter a valid email address.';
+  if (typeof data.email!=='string'||data.email.length>254||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email.trim())) return 'Enter a valid email address.';
   if (typeof data.bike!=='string'||!data.bike.trim()) return 'Add your bike model and frame size so we can discuss fit.';
   if (data.name.length>100 || data.bike.length>180 || (data.message||'').length>1500 || (data.airline||'').length>100) return 'Please shorten the details before continuing.';
   if (!PAYMENTS.includes(data.payment)) return 'Choose one of the listed payment preferences.';

@@ -1,0 +1,165 @@
+/* Shared finishing layer for the public site and the request journey. */
+:root{--paper:#fafcf9;--ink:#192b24;--muted:#526258;--line:#d6e0d8;--accent:#c5f548}
+html{scroll-padding-top:100px}
+body{font-size:1rem;line-height:1.6}
+[hidden]{display:none!important}
+button,input,select,textarea{font:inherit}
+button,a,input,summary{touch-action:manipulation}
+.shell{width:calc(100% - 64px)}
+.button{clip-path:none;border-radius:6px;font-size:.9375rem;letter-spacing:.01em;text-transform:none;min-height:50px;justify-content:center;gap:12px}
+.button:hover{background:#b9e53f;transform:none}
+.eyebrow{font-size:.8125rem;letter-spacing:.1em;color:#49634e}
+.hero-intro>p:not(.eyebrow){font-size:1.0625rem;max-width:470px}
+.hero-intro h1{font-size:clamp(4.25rem,7vw,6.5rem);line-height:.96}
+.hero-intro h1 em{color:#486833}
+.hero-track{opacity:.4}
+.hero-product{border-radius:10px;box-shadow:7px 7px 0 #d5eeaa;padding:20px 20px 0}
+.hero-product .gallery-stage{border-radius:8px}
+.gallery-controls>span,.hero-product .gallery-controls>span{font-size:.8125rem;text-transform:none;letter-spacing:0;line-height:1.5}
+.gallery-controls button{min-width:48px;min-height:48px;border-radius:4px}
+.hero-specs{font-size:.8125rem;padding:20px 4px;flex-wrap:wrap}
+.hero-specs strong{font-size:1rem;color:var(--ink)}
+.hero-specs a{font-size:.875rem;white-space:normal}
+.home-hire-form{border-radius:8px;padding:24px;box-shadow:0 8px 28px #18382705}
+.quick-title{align-items:baseline;flex-wrap:wrap;gap:8px}
+.quick-title h2{font-size:1.25rem}
+.quick-title>span{font-size:.875rem}
+.home-hire-form label{font-size:.875rem}
+.home-hire-form input{font-size:1rem;min-height:50px;background:#fff;border-radius:4px}
+.home-hire-form .button{justify-content:center;margin-top:20px!important}
+.quick-footnote{font-size:.875rem;line-height:1.6}
+.home-hire-form .auto-quote>div,.home-hire-form .quote-empty{font-size:.9375rem}
+.home-hire-form .auto-quote .quote-total{font-size:1.125rem}
+.hire-explainer{background:#eef4eb}
+.hire-explainer p{font-size:1rem;max-width:none}
+.hire-explainer h3{font-size:1.125rem}
+.hire-explainer li>span{display:none}
+.flight-summary>div>p:not(.eyebrow),.local-copy>p:not(.eyebrow),.faq details p,.reading-copy p,.hire-timeline p,.contact-layout p,.airline-row details p,.product-notes p{font-size:1rem;line-height:1.75}
+.lead,.airline-cost{font-size:1.0625rem}
+.small,.guide-warning{font-size:.875rem;line-height:1.7}
+.page-intro h1{overflow-wrap:anywhere}
+.page-intro .lead{max-width:650px}
+.footer-bottom{font-size:.875rem;gap:20px;flex-wrap:wrap}
+.footer-bottom nav{gap:20px;flex-wrap:wrap}
+.contact-email,.email-link{overflow-wrap:anywhere}
+.hire-home-link{font-size:.875rem;min-height:32px;align-items:center}
+.hire-progress button{font-size:.9375rem;min-height:44px}
+.hire-progress button>span{font-size:.8125rem}
+.hire-progress button:disabled{color:#63715f}
+.hire-panel{border-radius:8px;scroll-margin-top:95px}
+.hire-step-copy{font-size:1rem}
+.hire-step-heading .eyebrow{font-size:.8125rem}
+.availability-badge{font-size:.875rem;flex-shrink:1;max-width:200px;color:#3c5934;border-radius:4px}
+.hire-date-fields label{border-radius:5px}
+.hire-date-fields label>span{font-size:.875rem}
+.hire-date-fields input{font-size:1rem;min-height:36px}
+.duration-row>span,.duration-row button{font-size:.875rem}
+.duration-row button{min-height:44px;padding:8px 12px}
+.hire-calendar-header p,.hire-calendar-header p span{font-size:.875rem;color:#526258}
+.hire-calendar-header button{min-height:44px;min-width:44px}
+.hire-month h3{font-size:1.125rem}
+.hire-weekday{font-size:.875rem;color:#526258}
+.hire-day{font-size:1rem;min-height:40px}
+.calendar-key,.calendar-footnote{font-size:.875rem;line-height:1.65}
+.calendar-key button{min-height:44px}
+.hire-summary{border-radius:8px}
+.summary-product .eyebrow{font-size:.8125rem}
+.summary-product h2{font-size:1rem}
+.summary-product span,.summary-dates>div>span{font-size:.8125rem;color:#526258}
+.summary-dates strong{font-size:1.125rem}
+.hire-breakdown{font-size:.9375rem}
+.hire-total dt>small{font-size:.8125rem;color:#526258}
+.summary-note{font-size:.875rem;color:#425e38}
+.summary-facts{font-size:.875rem}
+.summary-facts dt{color:#526258}
+.summary-help{font-size:.875rem}
+.hire-panel label{font-size:.9375rem}
+.hire-panel label>small{font-size:.875rem;color:#526258}
+.hire-panel input:not([type=radio]):not([type=checkbox]),.hire-panel textarea{font-size:1rem;border-radius:4px}
+.extra-details summary,.extra-details summary span{font-size:.875rem;color:#526258}
+.review-block h3{font-size:1rem}
+.review-block-title button{font-size:.875rem;min-width:44px;min-height:44px}
+.review-block>p{font-size:1rem}
+.review-block>span,.review-message{font-size:.875rem!important;color:#526258}
+.payment-choices legend,.payment-choice strong{font-size:1rem}
+.payment-choice{border-radius:5px}
+.payment-choice small,.payment-context{font-size:.875rem;color:#526258}
+.terms-choice{font-size:.9375rem!important;color:#465a49}
+.terms-choice input{width:22px;height:22px;margin-top:3px}
+.submit-context,.email-alternative{font-size:.875rem;line-height:1.7;color:#526258}
+.email-alternative summary{min-height:44px;display:flex;align-items:center;text-decoration:underline;text-underline-offset:4px}
+.email-alternative button{min-height:44px;font-size:.875rem}
+.email-handoff{padding:20px;background:#eff6e7;border:1px solid #b9cda9;border-radius:6px;margin-top:22px;scroll-margin:100px;overflow-wrap:anywhere}
+.email-handoff h3{font-size:1.25rem;margin:0 0 10px}
+.email-handoff p{font-size:1rem;line-height:1.65;margin-top:10px}
+.email-handoff a{text-decoration:underline}
+.hire-back{font-size:.9375rem;min-height:44px}
+.hire-next{font-size:.9375rem;white-space:normal}
+.mobile-total span{font-size:.8125rem;color:#526258;line-height:1.4}
+.connection-notice,.hire-error{font-size:.9375rem}
+.receipt-reference,.receipt-reference strong{font-size:1rem}
+.receipt-next p,.hire-receipt>p:not(.eyebrow){font-size:1rem}
+.hire-receipt>.text-link{font-size:1rem;min-height:44px}
+.toast{font-size:1rem;max-width:calc(100% - 32px)}
+select{appearance:none;padding-right:40px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath d='m4 6 4 4 4-4' fill='none' stroke='%23465a49' stroke-width='1.5'/%3E%3C/svg%3E");background-position:right 14px center;background-repeat:no-repeat}
+@media(max-width:940px){
+ .hire-summary{position:static}
+ .hire-actions{padding-bottom:max(14px,env(safe-area-inset-bottom));gap:16px}
+ body[data-route=enquire]{padding-bottom:115px}
+ .mobile-total span{max-width:125px}
+ .hire-back{padding:8px}
+}
+@media(max-width:700px){
+ .shell{width:calc(100% - 36px)}
+ .landing-hero{padding:32px 0 40px}
+ .hero-layout{gap:26px}
+ .hero-intro .eyebrow{font-size:.8125rem}
+ .hero-intro h1{font-size:clamp(3.75rem,16vw,5rem)}
+ .hero-intro>p:not(.eyebrow){font-size:1rem}
+ .hero-product{padding:12px 12px 0;box-shadow:4px 4px 0 #d5eeaa}
+ .hero-product .gallery-controls>span{font-size:.8125rem;max-width:140px}
+ .hero-specs{gap:12px 20px;font-size:.8125rem}
+ .hero-specs strong{font-size:.9375rem}
+ .hero-specs a{font-size:.875rem;margin-left:0}
+ .home-hire-form{padding:18px}
+ .quick-title{display:block}
+ .quick-title>span{display:block;margin-top:8px;font-size:.875rem}
+ .home-hire-form label,.quick-footnote{font-size:.875rem}
+ .home-hire-form input{font-size:1rem}
+ .hire-explainer h3{font-size:1.125rem}
+ .hire-explainer p,.flight-summary>div>p:not(.eyebrow),.faq details p{font-size:1rem}
+ .hire-step-heading h2{font-size:2.375rem}
+ .availability-badge{max-width:none;font-size:.875rem}
+ .hire-progress button{font-size:.875rem;gap:7px}
+ .hire-date-fields{grid-template-columns:1fr 1fr;gap:10px}
+ .hire-date-fields .date-separator{display:none}
+ .hire-date-fields label{padding:10px 8px}
+ .hire-date-fields label>span{font-size:.8125rem}
+ .hire-panel{padding:22px 14px 28px}
+ .hire-day{min-height:40px;font-size:1rem}
+ .hire-calendar{gap:3px}
+ .hire-actions{padding:12px 16px max(12px,env(safe-area-inset-bottom));gap:8px;flex-wrap:wrap}
+ .mobile-total{flex:1;min-width:110px}
+ .mobile-total strong{font-size:2rem}
+ .mobile-total span{max-width:140px}
+ .hire-next{padding:12px 16px;font-size:.9375rem;min-height:48px}
+ .hire-back{font-size:.875rem}
+ .summary-facts>div{gap:16px}
+ .summary-facts dd{text-align:right}
+ .page-intro h1{font-size:clamp(2.25rem,10vw,3rem)}
+ body[data-route=about] .page-intro h1{font-size:clamp(1.75rem,7vw,2.5rem);text-transform:none}
+ .footer-top{gap:24px}
+ .footer-bottom nav a{display:inline-flex;min-height:44px;align-items:center}
+}
+@media(max-width:370px){
+ .shell{width:calc(100% - 28px)}
+ .home-hire-form .field-grid,.hire-date-fields{grid-template-columns:1fr}
+ .hire-progress button{font-size:.8125rem;gap:5px}
+ .hire-progress button>span{width:22px;height:22px}
+ .mobile-total{min-width:95px}
+ .hire-next{padding:10px 12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero-mobile-action{display:none}
+@media(max-width:700px){.hero-mobile-action{display:inline-flex;margin-top:20px}}

@@ -2,6 +2,10 @@
 
 Light sports design with electric lime accents. Original product photographs have no tint, filters or decoration over them.
 
+## Launch preparation
+
+Target: 11 December 2026. See [the launch checklist](deploy/LAUNCH.md) for completed verification, remaining owner decisions, domain and mailbox checks, and the one-box manual booking process. The Sites version prepares email requests; the optional rental API is not deployed by the static Site.
+
 ## Hire journey
 
 The homepage quote carries directly into a three-step dates, details and review flow. A collection date starts a five-day quote; 5/7/10/14-day shortcuts check the selected range. Desktop shows two calendar months. Mobile shows one month and keeps the total and next action at the bottom of the screen. Personal details stay in page memory across route and step changes, and are cleared by a full reload.
@@ -52,7 +56,7 @@ Product photographs are exact model references from Bike Box Alan. Commercial re
 
 Product: https://bikeboxalan.com/product/triathlon-easyfit/
 Technical information: https://bikeboxalan.com/about-bike-box-alan/technical-information-new/
-Bath: https://commons.wikimedia.org/wiki/File:Pulteney_Bridge,_Bath,_front_view.jpg — Fahdshariff, public domain.
+Bath: https://commons.wikimedia.org/wiki/File:Pulteney_Bridge,_Bath,_front_view.jpg : Fahdshariff, public domain.
 Barlow / Barlow Condensed: SIL Open Font License, included with the font assets.
 Airline policy links and date checked are in the airline guide; they are not live airline quotes.
 
