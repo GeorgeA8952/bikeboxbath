@@ -5,7 +5,7 @@ import { renderPage } from '../dist/page-content.js';
 import { CONTACT, escapeHtml } from '../dist/enquiry.js';
 
 const output = resolve(import.meta.dirname, '../dist');
-const brand = 'bikebox<span>bath</span>';
+const brand = 'Bike Box Bath';
 const topLinks = [
   ['box', 'The bike box'],
   ['pricing', 'Prices & hire'],
@@ -42,7 +42,7 @@ function documentHtml(route) {
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>${title}</title>
   <meta name="description" content="${description}">
-  <meta name="theme-color" content="#f5f6f0">
+  <meta name="theme-color" content="#fcfbf7">
   <meta name="robots" content="${page.index ? 'index,follow' : 'noindex,follow'}">
   <link rel="canonical" href="${canonical}">
   <meta property="og:type" content="website">

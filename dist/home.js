@@ -1,74 +1,58 @@
 import { money, PRICING } from './pricing.js';
 import { CONTACT } from './enquiry.js';
-import { faq } from './views.js';
 
-const day = money(PRICING.dailyPence);
-const minimum = money(PRICING.dailyPence * PRICING.minimumDays);
-const deposit = money(PRICING.depositPence);
+const minimumHire = PRICING.dailyPence * PRICING.minimumDays;
 
 export function homePage() {
   return `
-  <section class="bath-hero">
-    <div class="shell bath-hero-grid">
-      <div class="bath-hero-copy">
-        <p class="eyebrow">Bath, Somerset</p>
-        <h1>Bike box hire<br><em>in Bath</em></h1>
-        <p class="hero-lead">Hire a Bike Box Alan Triathlon Aero Easyfit for your next flight. Collect the hard-shell case in Bath and bring it back after your trip.</p>
-        <div class="hero-actions">
-          <a class="button" href="request-dates.html">Request your dates</a>
-          <a class="text-link" href="the-bike-box.html">Check the box and fit</a>
-        </div>
-        <p class="hero-contact">Questions about your bike or dates? <a href="mailto:${CONTACT}">${CONTACT}</a></p>
+  <section class="shell hire-opening">
+    <div class="hire-intro">
+      <h1>Bike box hire in Bath</h1>
+      <p>We hire out one Bike Box Alan Triathlon Aero Easyfit. Collection and return are by appointment in Bath.</p>
+      <p class="hire-rate"><strong>${money(PRICING.dailyPence)} a day</strong> <span>${PRICING.minimumDays} days minimum</span></p>
+      <p class="hire-price-note">Five days costs ${money(minimumHire)} plus a ${money(PRICING.depositPence)} refundable deposit. Collection and return days both count.</p>
+      <a class="text-link" href="hire-prices.html">Full prices and hire details</a>
+    </div>
+    <form id="quick-dates" class="home-hire-form" action="request-dates.html" method="get">
+      <h2>Get a quote</h2>
+      <div class="field-grid">
+        <label>Collection date<input type="date" name="start" required></label>
+        <label>Return date<input type="date" name="end" required></label>
       </div>
-      <figure class="bath-hero-photo">
-        <img src="assets/bath.jpg" alt="Pulteney Bridge over the River Avon in Bath" width="1600" height="1000" fetchpriority="high">
-        <figcaption>Pulteney Bridge, Bath</figcaption>
-      </figure>
+      <p class="form-error" id="quick-error" role="alert"></p>
+      <div id="quick-quote" aria-live="polite"></div>
+      <button class="button" type="submit">Continue with your dates</button>
+      <p class="quick-footnote">We’ll confirm whether the box is free and arrange payment by email.</p>
+    </form>
+  </section>
+
+  <section class="shell hire-information">
+    <div>
+      <h2>About the box</h2>
+      <p>The Easyfit is a hard case for road and triathlon bikes. If you’re unsure about fit, email us your bike model, frame size and handlebar setup.</p>
+      <dl class="box-dimensions">
+        <div><dt>Empty weight</dt><dd>Approx. 13.5 kg</dd></div>
+        <div><dt>External size</dt><dd>133 × 94 × 50 cm</dd></div>
+      </dl>
+      <a class="text-link" href="the-bike-box.html">Case and packing details</a>
+    </div>
+    <div>
+      <h2>Planning a flight?</h2>
+      <p>Your airline’s allowance usually includes the case. Check the size and packed weight limits on both legs before paying to take your bike.</p>
+      <a class="text-link" href="airline-bike-guide.html">Airline rules and weight calculator</a>
     </div>
   </section>
-  <section aria-label="Hire at a glance" class="hire-facts">
-    <dl class="shell hire-facts-grid">
-      <div><dt>${day} per day</dt><dd>${PRICING.minimumDays}-day minimum · ${minimum} hire</dd></div>
-      <div><dt>${deposit} deposit</dt><dd>Refundable after return inspection</dd></div>
-      <div><dt>Bath collection</dt><dd>Collection and return by appointment</dd></div>
-    </dl>
-  </section>
-  <section class="section home-quote" id="quote">
-    <div class="shell home-quote-grid">
-      <div>
-        <p class="eyebrow">Hire prices</p>
-        <h2>Know the cost<br>before you request</h2>
-        <p>Collection and return both count as hire days. Your quote separates the hire charge from the refundable deposit.</p>
-        <a class="text-link" href="hire-prices.html">See prices and collection details</a>
-      </div>
-      <form id="quick-dates" class="home-hire-form" action="request-dates.html" method="get">
-        <h3>Get your hire quote</h3>
-        <div class="field-grid">
-          <label>Collection date<input type="date" name="start" required></label>
-          <label>Return date<input type="date" name="end" required></label>
-        </div>
-        <p class="form-error" id="quick-error" role="alert"></p>
-        <div id="quick-quote" aria-live="polite"></div>
-        <button class="button" type="submit">Continue with your dates</button>
-        <p class="quick-footnote">We confirm availability by email and arrange payment separately.</p>
-      </form>
+
+  <section class="shell collection-note">
+    <div>
+      <h2>Collection and return</h2>
+      <p>Both are by appointment in Bath. We’ll agree times with you by email when we confirm your hire.</p>
+      <p>Bring photo ID. We check the case and supplied parts with you at collection, then inspect them again when you return it before settling the deposit.</p>
+      <a class="text-link" href="mailto:${CONTACT}">${CONTACT}</a>
     </div>
-  </section>
-  <section class="hire-explainer">
-    <div class="shell">
-      <h2>How it works</h2>
-      <ol class="home-hire-steps">
-        <li><div><h3>Send your dates</h3><p>Tell us when you need the box and what bike you’re taking. We’ll confirm whether the box is free.</p></div></li>
-        <li><div><h3>Collect in Bath</h3><p>Agree payment and a handover time. Bring photo ID and we’ll check the case and supplied parts together.</p></div></li>
-        <li><div><h3>Return after your trip</h3><p>Bring the box back at the agreed time. We inspect it and settle the deposit under the agreed hire terms.</p></div></li>
-      </ol>
-    </div>
-  </section>
-  <section class="section">
-    <div class="shell home-guide-grid">
-      <article><p class="eyebrow">The hire case</p><h2>Check your bike fits</h2><p>The Easyfit weighs about 13.5 kg empty and measures approximately 133 × 94 × 50 cm. Send your bike model and frame size if you’d like to discuss fit.</p><a class="text-link" href="the-bike-box.html">See the Easyfit specifications</a></article>
-      <article><p class="eyebrow">Before you fly</p><h2>Check your allowance</h2><p>Add the case, bike and packing weights. Check your airline’s bike rules and case dimensions for both flights.</p><a class="text-link" href="airline-bike-guide.html">Airline guide and weight calculator</a></article>
-    </div>
-  </section>
-  <section class="section home-faq"><div class="shell faq-layout"><h2>Before your first hire</h2>${faq()}</div></section>`;
+    <figure>
+      <img src="assets/bath.jpg" alt="Pulteney Bridge over the River Avon in Bath" width="840" height="450" loading="lazy">
+      <figcaption>Pulteney Bridge, Bath</figcaption>
+    </figure>
+  </section>`;
 }
