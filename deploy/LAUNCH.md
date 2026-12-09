@@ -1,6 +1,6 @@
 # Bike Box Bath launch preparation
 
-Target: Friday 11 December 2026. Reviewed 4 December 2026.
+Target: Friday 11 December 2026. Updated 9 December 2026.
 
 ## Agreed launch scope
 
@@ -34,12 +34,12 @@ The browser automation cannot open external email applications. An actual device
 
 - [ ] Owner updates the supplied Cloudflare DNS records. Recheck domain ownership verification, SSL and HTTPS routing. Check www separately if it should be used.
 - [ ] Owner confirms hello@bikeboxbath.co.uk receives mail and can reply. Test from a separate mailbox, including spam-folder checks.
-- [ ] Replace both product reference images with owned photographs. Check alt text, colour, actual empty weight and dimensions against the rental case. Update credits.
+- [ ] Add owned photographs of the actual rental case. The manufacturer reference photos were removed. Check alt text, colour, actual empty weight and dimensions against the rental case. Update credits.
 - [ ] Confirm prices and accepted payment methods.
 - [ ] Supply the trading identity/contact details, collection arrangements, cancellation/date-change policy, damage/loss arrangements, deposit return timing and privacy/record-retention decisions. Final terms and privacy copy remain incomplete until these are supplied and reviewed.
 - [ ] Keep one private booking calendar or register. Block both collection and return dates for confirmed hires; check it before confirming every request. Do not describe the website calendar as live availability in email-only mode.
 - [ ] Complete one end-to-end rehearsal on a real phone: quote, draft, send, receive, reply, record confirmed dates, arrange payment, handover checklist, return and deposit record.
-- [ ] When the above gates pass, deliberately enable public Site access and remove noindex for launch. Verify the domain in a signed-out browser. The preview currently preserves owner-only access and noindex.
+- [ ] Enable public Site access at launch and verify the domain in a signed-out browser. The preview uses owner-only access. The public customer pages already include indexable HTML and a sitemap. Submit https://bikeboxbath.co.uk/sitemap.xml from the verified Google Search Console property after the domain is public.
 
 ## Week plan
 

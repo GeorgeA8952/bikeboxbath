@@ -81,7 +81,7 @@ The database starts empty with one active case named Easyfit 01. No sample custo
 
 After step 6, admin is at:
 
-    https://bikeboxbath.co.uk/home/#/admin
+    https://bikeboxbath.co.uk/home/rental-admin.html
 
 It uses secure, HttpOnly, SameSite cookies, expiring sessions, rate-limited login and server-checked permissions/CSRF tokens. Passwords, sessions and customer data are never kept in browser storage. Restarting the service clears sign-in sessions.
 
@@ -91,7 +91,7 @@ Only after the API and HTTPS checks pass:
 
     printf '{"apiEnabled":true}\n' | sudo tee /var/www/bikeboxbath/home/runtime.json
 
-Refresh without cache. Open /home/#/admin and sign in. Add your real case inventory. Test one request with your own email and a future five-day range, confirm it in admin, and check those dates become unavailable. Cancel the test record afterwards if it is not a real hire.
+Refresh without cache. Open /home/rental-admin.html and sign in. Add your real case inventory. Test one request with your own email and a future five-day range, confirm it in admin, and check those dates become unavailable. Cancel the test record afterwards if it is not a real hire.
 
 If the site cannot connect, keep email enquiries available by switching back:
 

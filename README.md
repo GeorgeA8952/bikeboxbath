@@ -1,6 +1,6 @@
 # Bike Box Bath
 
-Light sports design with electric lime accents. Original product photographs have no tint, filters or decoration over them.
+Bike box hire in Bath, with a static website for quotes and email enquiries and an optional rental API.
 
 ## Launch preparation
 
@@ -20,6 +20,10 @@ Fixed £11 per calendar day; minimum 5 days. Collection and return dates both co
 
 Five days: £55 hire + £150 deposit = £205. Seven days: £77 hire + £150 deposit = £227. Late fees are additional, not an extra charge on an on-time quote. Pricing uses integer pennies and the same calculation on the client and rental server.
 
+## Search landing pages
+
+The build writes page content, page-specific metadata, canonical URLs, robots.txt and sitemap.xml directly into dist. Core pages can be read without JavaScript. The script progressively enhances navigation and the quote journey, and maps incoming legacy hash links to the matching page. Canonical URLs and the sitemap use https://bikeboxbath.co.uk/.
+
 ## Run and check
 
 Node.js 24 LTS, no npm install or third-party packages required:
@@ -32,7 +36,7 @@ The static preview runs at http://127.0.0.1:4173/home/ . Tests cover pricing, mi
 
 ## Admin and stored requests
 
-Admin is at /home/#/admin. The included Node/SQLite service stores requests and protects admin data behind password sign-in. It supports pending/confirmed/collected/returned/cancelled statuses, case inventory, overlapping-date checks, payment/deposit records, cash checks, ID and condition notes, actual return dates, late charges, damage notes, deposit refunds and anonymisation of eligible records. All admin reads and writes are checked on the server. No ID scans or case photo upload are provided; keep condition photos securely outside the public site.
+Admin is at /home/rental-admin.html. The included Node/SQLite service stores requests and protects admin data behind password sign-in. It supports pending/confirmed/collected/returned/cancelled statuses, case inventory, overlapping-date checks, payment/deposit records, cash checks, ID and condition notes, actual return dates, late charges, damage notes, deposit refunds and anonymisation of eligible records. All admin reads and writes are checked on the server. No ID scans or case photo upload are provided; keep condition photos securely outside the public site.
 
 No default live password, sample customers or sample hires are installed. One case, Easyfit 01, is created initially; configure actual inventory before taking requests. Admin lists the most recent 1,000 records. There is one operator account; user roles and multiple staff accounts are not included.
 
@@ -48,9 +52,9 @@ In the VPS ZIP: home is public; server and deploy must stay outside the web root
 
 ## Privacy and launch
 
-Publish the final operator/retention and cancellation/insurance arrangements before trading. The website collects no ID numbers, scans, card data or banking credentials. Enquiries and rental records contain personal data; limit access and agree deletion/backup retention. Noindex remains enabled while launch details are unfinished.
+Publish the final operator/retention and cancellation/insurance arrangements before trading. The website collects no ID numbers, scans, card data or banking credentials. Enquiries and rental records contain personal data; limit access and agree deletion/backup retention. The key customer pages are indexable once the domain serves the public Site.
 
-Product photographs are exact model references from Bike Box Alan. Commercial reuse permission has not been established: obtain permission or use owned photographs of the actual rental unit before public commercial use. Hire-unit decals and wear may differ. No manufacturer partnership is claimed.
+The homepage uses the credited Bath photograph. Add owned photographs of the actual rental box when available.
 
 ## Sources and licences
 
